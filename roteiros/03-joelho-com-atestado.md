@@ -5,6 +5,7 @@
 - **Cenário:** Academia com luzes de LED, corpo inteiro de frente. Ninguém mais em quadro
 - **Personagem:** só você, conforme `personagem/ficha.md`
 - **Corpo de referência:** o das fotos
+- **Barba:** cavanhaque com bigode
 - **Áudio:** sua voz, com texto na tela (depende da amostra de voz)
 - **Status:** roteiro aprovado, vídeo não gerado
 

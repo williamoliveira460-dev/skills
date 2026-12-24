@@ -5,6 +5,7 @@
 - **Cenário:** Banco de madeira do vestiário, meio corpo. Ninguém mais em quadro
 - **Personagem:** só você, conforme `personagem/ficha.md`
 - **Corpo de referência:** o dos vídeos
+- **Barba:** cavanhaque com bigode
 - **Áudio:** só música, com texto na tela
 - **Status:** roteiro aprovado, vídeo não gerado
 
