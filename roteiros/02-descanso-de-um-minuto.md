@@ -5,6 +5,7 @@
 - **Cenário:** Sala de aparelhos, corpo inteiro de frente, sentado no aparelho. Ninguém mais em quadro
 - **Personagem:** só você, conforme `personagem/ficha.md`
 - **Corpo de referência:** o dos vídeos
+- **Barba:** cavanhaque com bigode, como no vídeo do aparelho (181200)
 - **Áudio:** só música, com texto na tela
 - **Status:** roteiro aprovado, vídeo não gerado
 

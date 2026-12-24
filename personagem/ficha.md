@@ -7,7 +7,7 @@ Baseada em 4 vídeos (16 a 25 s) e 3 fotos enviados por você. **Status: suas de
 | Item      | Descrição                                                                                                                                                              |
 | --------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Cabelo    | Preto, cacheado, volumoso em cima, com cachos caindo na testa                                                                                                          |
-| Barba     | Quase sem barba, como no vídeo da barra (176528). Vale para toda a série                                                                                               |
+| Barba     | Quase sem barba, como no vídeo da barra (176528). Exceção: roteiro 2, com cavanhaque                                                                                   |
 | Rosto     | Sobrancelhas escuras e marcadas, olhos escuros                                                                                                                         |
 | Pele      | Morena                                                                                                                                                                 |
 | Corpo     | Atlético, ombros e braços definidos. Duas referências alternadas entre os reels: a dos vídeos e a das fotos, mais musculosa. Dentro de um mesmo reel, o corpo não muda |
@@ -52,6 +52,6 @@ Baseada em 4 vídeos (16 a 25 s) e 3 fotos enviados por você. **Status: suas de
 
 - Só você aparece. Fundo vazio ou desfocado: há outras pessoas em parte do material, e elas não entram.
 - Sem nomes, imagens, marcas ou clipes de terceiros. O vídeo 206136 usa um trecho de programa de pesca com outra pessoa, então serve só como referência de formato.
-- Cabelo e barba iguais em todos os vídeos da série. O corpo alterna entre as duas referências, um por reel.
+- Cabelo igual em todos os vídeos da série. Barba conforme a tabela de aparência. O corpo alterna entre as duas referências, um por reel.
 - "Vídeo feito com IA" na tela e na legenda, e rótulo de IA do Instagram ativado ao postar.
 - Nenhuma geração paga nem postagem sem a sua aprovação.
